@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arse Textil | Reparación y Venta de Máquinas de Coser en Caborca, Sonora</title>
+    <meta name="description" content="Taller especializado en reparación, mantenimiento y venta de máquinas de coser industriales y domésticas en Caborca, Sonora. Refacciones, prensatelas, agujas e hilos. Cotiza por WhatsApp.">
+    <meta name="keywords" content="reparación de máquinas de coser, mecánico de máquinas de coser, refacciones para máquinas de coser, prensatelas, máquinas Singer, máquinas Juki, Arse Textil, Caborca Sonora, Av. México 32 y 33">
+    <meta name="author" content="Arse Textil">
+    <meta property="og:title" content="Arse Textil | Reparación y Venta de Máquinas de Coser">
+    <meta property="og:description" content="Reparación, mantenimiento y venta de máquinas de coser industriales y domésticas. Refacciones y accesorios de calidad en Caborca, Sonora.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="img/logo.png">
+    <meta name="theme-color" content="#E31E24">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="img/logo.png" type="image/png">
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader" role="status" aria-label="Cargando">
+    <div class="loader-inner">
+        <img src="img/logo.png" alt="Arse Textil" class="loader-logo">
+        <div class="loader-spinner"></div>
+        <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    </div>
+</div>
+
+<!-- NAVBAR -->
+<header id="navbar">
+    <div class="nav-wrap">
+        <a href="#hero" class="nav-brand" aria-label="Inicio">
+            <img src="img/logo.png" alt="Arse Textil" class="nav-logo-img">
+            <span class="nav-logo-text">ARSE <em>TEXTIL</em></span>
+        </a>
+        <nav class="nav-links" aria-label="Principal">
+            <a href="#colecciones">Catálogo</a>
+            <a href="#especialidades">Especialidades</a>
+            <a href="#proceso">Proceso</a>
+            <a href="#testimonios">Reseñas</a>
+        </nav>
+        <div class="nav-actions">
+            <a href="https://wa.me/526535383248" target="_blank" rel="noopener" class="btn-nav-wa">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                WhatsApp
+            </a>
+            <a href="#colecciones" class="btn-nav-primary">Ver Catálogo</a>
+        </div>
+        <button class="nav-burger" id="nav-burger" aria-label="Menú" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div id="nav-mobile" role="dialog" aria-modal="true" aria-label="Menú de navegación">
+    <div class="nm-header">
+        <img src="img/logo.png" alt="Arse Textil" class="nm-logo">
+        <button id="nav-close" aria-label="Cerrar menú">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+    </div>
+    <nav class="nm-nav">
+        <a href="#colecciones" class="nm-link">
+            <span class="nm-num">01</span>
+            <span class="nm-text">Catálogo</span>
+            <svg class="nm-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#especialidades" class="nm-link">
+            <span class="nm-num">02</span>
+            <span class="nm-text">Especialidades</span>
+            <svg class="nm-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#proceso" class="nm-link">
+            <span class="nm-num">03</span>
+            <span class="nm-text">Proceso</span>
+            <svg class="nm-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#testimonios" class="nm-link">
+            <span class="nm-num">04</span>
+            <span class="nm-text">Reseñas</span>
+            <svg class="nm-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#contacto" class="nm-link">
+            <span class="nm-num">05</span>
+            <span class="nm-text">Contacto</span>
+            <svg class="nm-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+    </nav>
+    <div class="nm-footer">
+        <a href="https://wa.me/526535383248" target="_blank" rel="noopener" class="nm-wa-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            Escríbenos por WhatsApp
+        </a>
+        <div class="nm-social">
+            <a href="https://www.facebook.com/profile.php?id=100084724234312" target="_blank" rel="noopener" aria-label="Facebook">FB</a>
+        </div>
+    </div>
+</div>
+
+<main>
+
+<!-- ═══════ HERO ═══════ -->
+<section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-wrap">
+        <div class="hero-content">
+            <div class="h-anim" style="--d:.3s">
+                <span class="hero-badge"><span class="badge-dot"></span>Taller de Costura · Av. México 32 y 33</span>
+            </div>
+            <h1 class="hero-title h-anim" style="--d:.55s">
+                Máquinas de Coser que<br><span class="hero-red">Transforman</span><br>tu Producción.
+            </h1>
+            <p class="hero-sub h-anim" style="--d:.8s">
+                Reparación, mantenimiento y venta de máquinas de coser industriales y domésticas. Refacciones originales, prensatelas, agujas e hilos para que tu taller nunca se detenga.
+            </p>
+            <div class="hero-ctas h-anim" style="--d:1.0s">
+                <a href="https://wa.me/526535383248?text=Hola%2C%20me%20gustaria%20cotizar%20la%20reparacion%20de%20mi%20maquina%20de%20coser." target="_blank" rel="noopener" class="btn-primary">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                    Solicitar Cotización
+                </a>
+                <a href="#colecciones" class="btn-secondary">
+                    Ver Catálogo
+                    <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                </a>
+            </div>
+            <div class="hero-stats h-anim" style="--d:1.25s">
+                <div class="hs"><strong>6<span>+</span></strong><small>Marcas Atendidas</small></div>
+                <div class="hs-sep"></div>
+                <div class="hs"><strong>100<span>%</span></strong><small>Garantía en Refacciones</small></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ MARQUEE ═══════ -->
+<div class="marquee-section" aria-hidden="true">
+    <div class="marquee-track">
+        <span>Reparación de Máquinas</span><span class="mdot"></span>
+        <span>Venta de Refacciones</span><span class="mdot"></span>
+        <span>Mantenimiento Preventivo</span><span class="mdot"></span>
+        <span>Máquinas Industriales y Domésticas</span><span class="mdot"></span>
+        <span>Caborca, Sonora</span><span class="mdot"></span>
+        <span>Asesoría Técnica Especializada</span><span class="mdot"></span>
+        <span>Garantía en Reparaciones</span><span class="mdot"></span>
+        <span>Reparación de Máquinas</span><span class="mdot"></span>
+        <span>Venta de Refacciones</span><span class="mdot"></span>
+        <span>Mantenimiento Preventivo</span><span class="mdot"></span>
+        <span>Máquinas Industriales y Domésticas</span><span class="mdot"></span>
+        <span>Caborca, Sonora</span><span class="mdot"></span>
+        <span>Asesoría Técnica Especializada</span><span class="mdot"></span>
+        <span>Garantía en Reparaciones</span><span class="mdot"></span>
+    </div>
+</div>
+
+<!-- ═══════ ESPECIALIDADES ═══════ -->
+<section id="especialidades" class="s-dark">
+    <div class="s-wrap">
+        <div class="s-head reveal">
+            <span class="s-label">Nuestra Especialidad</span>
+            <h2 class="s-title s-title-light">Todo lo que tu Máquina<br>de Coser Necesita</h2>
+            <p class="s-sub s-sub-light">Nos especializamos en dos áreas que mantienen tu producción textil sin interrupciones.</p>
+        </div>
+        <div class="espec-grid">
+            <article class="espec-card reveal" style="--delay:.1s">
+                <span class="espec-num">01</span>
+                <div class="espec-icon">
+                    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M23 7a5 5 0 01-6.78 6.78L9 21H5v-4l7.22-7.22A5 5 0 0119 3l-3.5 3.5 2 2L21 5a5 5 0 012 2z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <h3>Reparación y Mantenimiento</h3>
+                <p>Diagnóstico preciso y reparación de máquinas industriales y domésticas: Singer, Juki y más marcas. Mantenimiento preventivo para alargar la vida de tu equipo.</p>
+                <a href="https://wa.me/526535383248?text=Hola%2C%20quiero%20solicitar%20un%20diagnostico%20para%20mi%20maquina%20de%20coser." target="_blank" rel="noopener" class="espec-link">Solicitar diagnóstico <svg viewBox="0 0 20 20" fill="currentColor" width="14" height="14"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></a>
+            </article>
+            <article class="espec-card reveal" style="--delay:.25s">
+                <span class="espec-num">02</span>
+                <div class="espec-icon">
+                    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><ellipse cx="16" cy="8" rx="10" ry="3"/><ellipse cx="16" cy="24" rx="10" ry="3"/><path d="M6 8v16M26 8v16M11 8c0 3 1 4 5 4s5-1 5-4M11 24c0-3 1-4 5-4s5 1 5 4"/></svg>
+                </div>
+                <h3>Venta de Máquinas y Refacciones</h3>
+                <p>Máquinas nuevas y seminuevas, prensatelas, agujas, hilos industriales, tijeras de sastre y accesorios. Todo lo que necesitas para coser sin parar.</p>
+                <a href="https://wa.me/526535383248?text=Hola%2C%20quiero%20ver%20que%20maquinas%20y%20refacciones%20tienen%20disponibles." target="_blank" rel="noopener" class="espec-link">Ver refacciones disponibles <svg viewBox="0 0 20 20" fill="currentColor" width="14" height="14"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></a>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ COLECCIONES ═══════ -->
+<section id="colecciones" class="s-gray">
+    <div class="s-wrap">
+        <div class="cols-header">
+            <div class="reveal">
+                <span class="s-label">Catálogo Arse Textil</span>
+                <h2 class="s-title">Máquinas, Refacciones<br>y Herramientas</h2>
+            </div>
+            <a href="https://wa.me/526535383248" target="_blank" rel="noopener" class="btn-outline-dark reveal">Cotizar por WhatsApp →</a>
+        </div>
+        <div class="cols-grid">
+
+            <!-- Máquinas Industriales -->
+            <article class="col-card reveal" style="--delay:.05s">
+                <div class="col-img">
+                    <span class="col-tag">Industrial</span>
+                    <img src="img/709821622_962956246538508_8485215650248063006_n.jpg" alt="Máquina de coser industrial Juki para talleres de confección">
+                </div>
+                <div class="col-info">
+                    <h3>Máquinas Industriales</h3>
+                    <p>Máquina plana industrial, ideal para talleres de confección y producción en serie.</p>
+                    <div class="col-foot">
+                        <a href="https://wa.me/526535383248?text=Hola%2C%20me%20interesan%20las%20maquinas%20industriales%20que%20tienen%20disponibles." target="_blank" rel="noopener" style="font-size:.85rem;font-weight:600;color:inherit;text-decoration:none;display:flex;align-items:center;gap:6px;">Ver catálogo de industriales <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Máquinas Domésticas -->
+            <article class="col-card reveal" style="--delay:.15s">
+                <div class="col-img">
+                    <span class="col-tag">Doméstica</span>
+                    <img src="img/708517508_962958619871604_727694036134348380_n.jpg" alt="Máquina de coser Singer para el hogar con accesorios originales">
+                </div>
+                <div class="col-info">
+                    <h3>Máquinas Domésticas</h3>
+                    <p>Máquinas para el hogar y costureras independientes, completas con accesorios originales.</p>
+                    <div class="col-foot">
+                        <a href="https://wa.me/526535383248?text=Hola%2C%20me%20interesan%20las%20maquinas%20domesticas%20que%20tienen%20disponibles." target="_blank" rel="noopener" style="font-size:.85rem;font-weight:600;color:inherit;text-decoration:none;display:flex;align-items:center;gap:6px;">Ver catálogo de domésticas <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Planchas de vapor -->
+            <article class="col-card reveal" style="--delay:.25s">
+                <div class="col-img">
+                    <span class="col-tag">Planchado</span>
+                    <img src="img/708394759_962932416540891_5000072155045859401_n.jpg" alt="Plancha de vapor industrial con caldera Silver Star para acabado de telas">
+                </div>
+                <div class="col-info">
+                    <h3>Planchas de Vapor Industrial</h3>
+                    <p>Planchas y calderas de vapor para acabados profesionales en telas y prendas.</p>
+                    <div class="col-foot">
+                        <a href="https://wa.me/526535383248?text=Hola%2C%20me%20interesan%20las%20planchas%20de%20vapor%20industriales%20que%20tienen." target="_blank" rel="noopener" style="font-size:.85rem;font-weight:600;color:inherit;text-decoration:none;display:flex;align-items:center;gap:6px;">Ver catálogo de planchas <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Ojilladoras / Remachadoras -->
+            <article class="col-card reveal" style="--delay:.10s">
+                <div class="col-img">
+                    <span class="col-tag">Ojal y Remache</span>
+                    <img src="img/709941068_962954573205342_7892295160329443359_n.jpg" alt="Máquina ojilladora y remachadora manual para botones y ojillos">
+                </div>
+                <div class="col-info">
+                    <h3>Ojilladoras y Remachadoras</h3>
+                    <p>Equipo para colocar ojillos, remaches y botones de presión de forma rápida y resistente.</p>
+                    <div class="col-foot">
+                        <a href="https://wa.me/526535383248?text=Hola%2C%20me%20interesan%20las%20ojilladoras%20y%20remachadoras%20que%20tienen." target="_blank" rel="noopener" style="font-size:.85rem;font-weight:600;color:inherit;text-decoration:none;display:flex;align-items:center;gap:6px;">Ver catálogo de ojilladoras <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Tijeras de sastre -->
+            <article class="col-card reveal" style="--delay:.20s">
+                <div class="col-img">
+                    <span class="col-tag">Corte</span>
+                    <img src="img/734797763_988755453958587_1521564228101605899_n.jpg" alt="Tijeras de sastre profesionales Tupi Scissors para corte de tela">
+                </div>
+                <div class="col-info">
+                    <h3>Tijeras de Sastre</h3>
+                    <p>Tijeras profesionales para corte de tela de alta precisión y durabilidad.</p>
+                    <div class="col-foot">
+                        <a href="https://wa.me/526535383248?text=Hola%2C%20me%20interesan%20las%20tijeras%20de%20sastre%20que%20tienen%20disponibles." target="_blank" rel="noopener" style="font-size:.85rem;font-weight:600;color:inherit;text-decoration:none;display:flex;align-items:center;gap:6px;">Ver catálogo de tijeras <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Prensatelas y refacciones -->
+            <article class="col-card reveal" style="--delay:.30s">
+                <div class="col-img">
+                    <span class="col-tag">Refacciones</span>
+                    <img src="img/734797867_990558717111594_1682632551208397073_n.jpg" alt="Kit de prensatelas y refacciones originales para máquinas de coser">
+                </div>
+                <div class="col-info">
+                    <h3>Prensatelas y Accesorios</h3>
+                    <p>Kits de prensatelas, agujas, bobinas y refacciones originales para toda marca de máquina.</p>
+                    <div class="col-foot">
+                        <a href="https://wa.me/526535383248?text=Hola%2C%20me%20interesan%20los%20prensatelas%20y%20refacciones%20que%20tienen." target="_blank" rel="noopener" style="font-size:.85rem;font-weight:600;color:inherit;text-decoration:none;display:flex;align-items:center;gap:6px;">Ver catálogo de refacciones <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ PROCESO ═══════ -->
+<section id="proceso" class="s-white">
+    <div class="s-wrap">
+        <div class="s-head s-head-center reveal">
+            <span class="s-label s-label-center">Así de Fácil</span>
+            <h2 class="s-title">Tu Máquina Reparada en<br>Cuatro Pasos</h2>
+            <p class="s-sub s-sub-center">Sin complicaciones ni demoras. Recuperar tu máquina de coser es un proceso claro y transparente.</p>
+        </div>
+        <div class="process-grid">
+            <div class="process-step reveal" style="--delay:.05s">
+                <div class="step-num"><span>01</span></div>
+                <h3>Cuéntanos la Falla</h3>
+                <p>Trae tu máquina al taller o descríbenos qué le sucede por WhatsApp.</p>
+            </div>
+            <div class="process-step reveal" style="--delay:.15s">
+                <div class="step-num"><span>02</span></div>
+                <h3>Cotiza sin Costo</h3>
+                <p>Revisamos tu equipo y te damos un precio claro, sin sorpresas.</p>
+            </div>
+            <div class="process-step reveal" style="--delay:.25s">
+                <div class="step-num"><span>03</span></div>
+                <h3>Reparación Profesional</h3>
+                <p>Mario Arredondo repara tu máquina con refacciones de calidad.</p>
+            </div>
+            <div class="process-step reveal" style="--delay:.35s">
+                <div class="step-num step-num-red"><span>04</span></div>
+                <h3>¡Recíbela Lista para Coser!</h3>
+                <p>Entrega puntual y garantía incluida en cada reparación.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ BENEFICIOS ═══════ -->
+<section id="beneficios" class="s-gray">
+    <div class="s-wrap">
+        <div class="s-head reveal">
+            <span class="s-label">¿Por Qué Elegirnos?</span>
+            <h2 class="s-title">La Diferencia<br>que se Nota</h2>
+        </div>
+        <div class="benefits-grid">
+            <div class="ben-card reveal" style="--delay:.05s"><div class="ben-icon">🔧</div><h3>Mecánico Especializado</h3><p>Mario Arredondo, con años de experiencia en máquinas industriales y domésticas.</p></div>
+            <div class="ben-card reveal" style="--delay:.12s"><div class="ben-icon">🧵</div><h3>Refacciones Originales</h3><p>Prensatelas, agujas, bobinas e hilos de marcas reconocidas en el sector textil.</p></div>
+            <div class="ben-card reveal" style="--delay:.19s"><div class="ben-icon">⚙️</div><h3>Industrial y Doméstico</h3><p>Damos servicio a talleres de confección y a costureras del hogar por igual.</p></div>
+            <div class="ben-card reveal" style="--delay:.26s"><div class="ben-icon">💰</div><h3>Precios Justos</h3><p>Cotización transparente antes de cualquier reparación, sin letra pequeña.</p></div>
+            <div class="ben-card reveal" style="--delay:.33s"><div class="ben-icon">📍</div><h3>Av. México 32 y 33</h3><p>En el corazón de Caborca, Sonora. Fácil de encontrar y de visitar.</p></div>
+            <div class="ben-card reveal" style="--delay:.40s"><div class="ben-icon">✅</div><h3>Garantía en Reparaciones</h3><p>Respaldamos nuestro trabajo en cada servicio que realizamos.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ ESTADÍSTICAS ═══════ -->
+<section id="estadisticas" class="s-red">
+    <div class="s-wrap">
+        <div class="stats-grid">
+            <div class="stat-item reveal" style="--delay:.05s">
+                <div class="stat-val"><strong class="counter" data-target="6">0</strong><span>+</span></div>
+                <p>Marcas de máquinas atendidas</p>
+            </div>
+            <div class="stat-item reveal" style="--delay:.25s">
+                <div class="stat-val"><strong class="counter" data-target="100">0</strong><span>%</span></div>
+                <p>Garantía en refacciones</p>
+            </div>
+            <div class="stat-item reveal" style="--delay:.35s">
+                <div class="stat-val"><strong class="counter" data-target="24">0</strong><span>h</span></div>
+                <p>Respuesta a cotizaciones</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ TESTIMONIOS ═══════ -->
+<section id="testimonios" class="s-white">
+    <div class="s-wrap">
+        <div class="s-head s-head-center reveal">
+            <span class="s-label s-label-center">Lo Que Dicen</span>
+            <h2 class="s-title">Talleres y Costureras que<br>ya Confían en Nosotros</h2>
+        </div>
+        <div class="testi-grid">
+            <article class="testi-card reveal" style="--delay:.05s">
+                <div class="stars">★★★★★</div>
+                <blockquote>"Llevé mi máquina industrial que ya no cosía parejo y Mario la dejó como nueva. Rapidez y buen precio."</blockquote>
+                <div class="testi-author">
+                    <div class="testi-av" style="background:var(--red)">T</div>
+                    <div><strong>Taller de Confección</strong><span>Caborca, Sonora</span></div>
+                </div>
+            </article>
+            <article class="testi-card reveal" style="--delay:.12s">
+                <div class="stars">★★★★★</div>
+                <blockquote>"Mi máquina familiar tenía años sin usarse. La revisaron a fondo y ahora cose mejor que cuando la compré."</blockquote>
+                <div class="testi-author">
+                    <div class="testi-av" style="background:var(--gold)">C</div>
+                    <div><strong>Costurera Independiente</strong><span>Caborca, Sonora</span></div>
+                </div>
+            </article>
+            <article class="testi-card reveal" style="--delay:.19s">
+                <div class="stars">★★★★★</div>
+                <blockquote>"Compré ahí mis prensatelas y agujas, tienen variedad y me asesoraron bien sobre cuál necesitaba."</blockquote>
+                <div class="testi-author">
+                    <div class="testi-av" style="background:#2f2c28">P</div>
+                    <div><strong>Cliente Arse Textil</strong><span>Caborca, Sonora</span></div>
+                </div>
+            </article>
+            <article class="testi-card reveal" style="--delay:.26s">
+                <div class="stars">★★★★★</div>
+                <blockquote>"Excelente atención, me explicaron la falla de mi máquina antes de cobrarme nada. Muy honestos y claros."</blockquote>
+                <div class="testi-author">
+                    <div class="testi-av" style="background:var(--red-h)">R</div>
+                    <div><strong>Cliente Arse Textil</strong><span>Caborca, Sonora</span></div>
+                </div>
+            </article>
+            <article class="testi-card reveal" style="--delay:.33s">
+                <div class="stars">★★★★★</div>
+                <blockquote>"La plancha de vapor de mi taller se descompuso y en un día ya la tenía funcionando otra vez."</blockquote>
+                <div class="testi-author">
+                    <div class="testi-av" style="background:var(--gold-h)">L</div>
+                    <div><strong>Taller de Confección</strong><span>Caborca, Sonora</span></div>
+                </div>
+            </article>
+            <article class="testi-card reveal" style="--delay:.40s">
+                <div class="stars">★★★★★</div>
+                <blockquote>"Buen servicio y refacciones originales. Ya es el taller de confianza para el mantenimiento de mis máquinas."</blockquote>
+                <div class="testi-author">
+                    <div class="testi-av" style="background:var(--red)">M</div>
+                    <div><strong>Costurera Independiente</strong><span>Caborca, Sonora</span></div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ CTA ═══════ -->
+<section id="cta" class="s-dark">
+    <div class="s-wrap">
+        <div class="cta-inner reveal">
+            <span class="s-label s-label-white">¿Listo para Reparar tu Máquina?</span>
+            <h2 class="s-title s-title-light">Tu Máquina de Coser Está<br>a un Mensaje de Distancia</h2>
+            <p class="s-sub s-sub-light">Escríbenos y cuéntanos qué le pasa a tu máquina. Te damos un diagnóstico claro, sin costo y sin compromiso.</p>
+            <div class="cta-btns">
+                <a href="https://wa.me/526535383248?text=Hola%20Arse%20Textil%2C%20me%20gustaria%20mas%20informacion%20sobre%20sus%20servicios%20y%20productos." target="_blank" rel="noopener" class="btn-wa-big">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                    Chatear por WhatsApp
+                </a>
+                <a href="#colecciones" class="btn-cat-ghost">Ver Catálogo Completo →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ CONTACTO ═══════ -->
+<section id="contacto" class="s-gray">
+    <div class="s-wrap">
+        <div class="contact-grid">
+            <div class="contact-info reveal">
+                <span class="s-label">Contáctanos</span>
+                <h2 class="s-title">¿Tienes Alguna<br>Pregunta?</h2>
+                <p class="s-sub">Nuestro equipo está listo para ayudarte. Escríbenos y te respondemos a la brevedad.</p>
+                <div class="contact-items">
+                    <div class="contact-item"><div class="ci-icon">📱</div><div><strong>WhatsApp</strong><span>653 538 3248</span></div></div>
+                    <div class="contact-item"><div class="ci-icon">☎️</div><div><strong>Teléfono (Mario Arredondo)</strong><span><a href="tel:+526531192568">653 119 2568</a></span></div></div>
+                    <div class="contact-item"><div class="ci-icon">📍</div><div><strong>Ubicación</strong><span>Av. México 32 y 33, Caborca, Sonora, C.P. 83490</span></div></div>
+                    <div class="contact-item"><div class="ci-icon">🕐</div><div><strong>Horario</strong><span>Lun–Sáb · 9:00am–6:00pm</span></div></div>
+                </div>
+                <div class="contact-map" style="margin:20px 0;border-radius:12px;overflow:hidden;">
+                    <iframe src="https://www.google.com/maps?q=Av.%20Mexico%2032%2C%20Caborca%2C%20Sonora%2C%2083490&output=embed" width="100%" height="240" style="border:0;display:block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <div class="social-row">
+                    <a href="https://www.facebook.com/profile.php?id=100084724234312" target="_blank" rel="noopener" class="soc-btn" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                    </a>
+                    <a href="https://wa.me/526535383248" target="_blank" rel="noopener" class="soc-btn" aria-label="WhatsApp">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="contact-form-wrap reveal" style="--delay:.2s">
+                <div class="contact-form">
+                    <h3>Solicita tu Cotización</h3>
+                    <p>Llena el formulario y te contactamos en minutos.</p>
+                    <form id="wa-form" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Nombre completo</label>
+                                <input type="text" id="name" required placeholder="Ej. Nombre Apellido" autocomplete="name">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Teléfono (opcional)</label>
+                                <input type="tel" id="phone" placeholder="Ej. 653 000 0000" autocomplete="tel">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="interest">¿En qué estás interesado?</label>
+                            <select id="interest" required>
+                                <option value="" disabled selected>Selecciona una opción</option>
+                                <option value="Reparación de máquina">Reparación de máquina</option>
+                                <option value="Venta de máquina">Venta de máquina</option>
+                                <option value="Refacciones y accesorios">Refacciones y accesorios</option>
+                                <option value="Otro">Otro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Cuéntanos más (opcional)</label>
+                            <textarea id="message" placeholder="Ej. Mi máquina no cose parejo..." rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn-form-submit">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                            Enviar por WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer id="footer">
+    <div class="footer-wrap">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <img src="img/logo.png" alt="Arse Textil" class="footer-logo-img">
+                <p>Taller especializado en reparación, mantenimiento y venta de máquinas de coser industriales y domésticas. Refacciones y accesorios de calidad en Caborca, Sonora.</p>
+                <div class="footer-soc">
+                    <a href="https://www.facebook.com/profile.php?id=100084724234312" target="_blank" rel="noopener" aria-label="Facebook">FB</a>
+                    <a href="https://wa.me/526535383248" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Servicios</h4>
+                <ul>
+                    <li><a href="#especialidades">Reparación de Máquinas</a></li>
+                    <li><a href="#colecciones">Venta de Máquinas</a></li>
+                    <li><a href="#colecciones">Refacciones y Accesorios</a></li>
+                    <li><a href="#proceso">Mantenimiento Preventivo</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Empresa</h4>
+                <ul>
+                    <li><a href="#especialidades">Especialidades</a></li>
+                    <li><a href="#beneficios">¿Por qué Elegirnos?</a></li>
+                    <li><a href="#proceso">Proceso de Servicio</a></li>
+                    <li><a href="#testimonios">Reseñas</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <ul>
+                    <li><a href="https://wa.me/526535383248" target="_blank" rel="noopener">WhatsApp Directo</a></li>
+                    <li><a href="tel:+526531192568">Llamar al Taller</a></li>
+                    <li><a href="https://www.facebook.com/profile.php?id=100084724234312" target="_blank" rel="noopener">Facebook</a></li>
+                    <li><a href="#contacto">Av. México 32 y 33</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Arse Textil · Todos los derechos reservados.</p>
+            <p>Caborca, Sonora · México</p>
+        </div>
+    </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/526535383248" target="_blank" rel="noopener" class="wa-float" aria-label="Contactar por WhatsApp">
+    <span class="wa-tip">¡Escríbenos!</span>
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
